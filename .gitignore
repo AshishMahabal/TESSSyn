@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 final_pipeline/outputs/
 data/tess_combined.h5
+examples/figures/
+.ipynb_checkpoints/

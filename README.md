@@ -81,6 +81,10 @@ All files sit together in one folder (`$TESS_FP_OUTPUT_ROOT`).
 | `char_priors.npz`, `s1_refine.parquet`, `holdout.parquet`, `templates_summary.parquet`, `donors_summary.parquet` | 38 MB | inputs of the resynthesis stage | repaint |
 | `calibration_grid_global_v6.parquet`, `calibration_report_global_v6.parquet` | < 1 MB | the calibration search and the real-data targets | verify |
 | `hygiene.parquet`, `hygiene_rejects.parquet` | 6 MB | the cleaning record of every real light curve | provenance |
+| logs, transfer-test and benchmark tables | 27 MB | everything else `paper/refresh.sh` reads | regenerate the paper |
+| `synth_naive_v6.h5`, `synth_uniform_v6.h5`, their summaries, `char_table.naive_v6.parquet` | 12.6 GB | the naive and uniform-donor control sets | repeat the controls |
+
+[docs/DATA_FILES.md](docs/DATA_FILES.md) lists every file by name, the stage that writes it, and which files each use needs.
 
 The class codes are `Cepheids DSCT EA EB EW GCAS HADS ROT RRab RRcd YSO`. They follow Table 5 of [Gao et al. (2025)](https://ui.adsabs.harvard.edu/abs/2025ApJS..276...57G), from which the real cohort is drawn.
 

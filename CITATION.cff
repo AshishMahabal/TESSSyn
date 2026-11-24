@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software or the TESSSyn data, please cite the paper below."
+title: "TESSSyn: generator for difficulty-calibrated synthetic TESS light curves"
+type: software
+version: 1.0.0
+date-released: 2026-11-24
+license: Apache-2.0
+repository-code: "https://github.com/AshishMahabal/TESSSyn"
+authors:
+  - family-names: Lohia
+    given-names: Tejas
+    orcid: "https://orcid.org/0009-0007-0218-0657"
+    affiliation: "Indian Institute of Technology Gandhinagar"
+  - family-names: Mahabal
+    given-names: Ashish
+    orcid: "https://orcid.org/0000-0003-2242-0244"
+    affiliation: "California Institute of Technology"
+keywords:
+  - TESS
+  - variable stars
+  - light curves
+  - synthetic data
+  - period finding
+  - machine learning
+preferred-citation:
+  type: article
+  title: "Synthetic Training Sets No Easier Than the Survey: Difficulty-Calibrated TESS Light Curves for Machine Learning"
+  authors:
+    - family-names: Lohia
+      given-names: Tejas
+    - family-names: Mahabal
+      given-names: Ashish
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.23195170"

@@ -7,7 +7,8 @@ calibrated so that each class is as hard to fold as the real survey.
 
 <p align="center">
   <a href="https://doi.org/10.5281/zenodo.23195170"><img src="https://img.shields.io/badge/paper-10.5281%2Fzenodo.23195170-1b3a6b" alt="Paper"></a>
-  <a href="https://doi.org/10.5281/zenodo.XXXXXXX"><img src="https://img.shields.io/badge/data-Zenodo-1b3a6b" alt="Data"></a>
+  <a href="https://data.caltech.edu"><img src="https://img.shields.io/badge/data-CaltechDATA-1b3a6b" alt="Data"></a>
+  <a href="https://github.com/AshishMahabal/TESSSyn/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/version-1.0.0-informational" alt="Version 1.0.0"></a>
   <img src="https://img.shields.io/badge/python-3.9-informational" alt="Python 3.9">
 </p>
 
@@ -18,7 +19,7 @@ calibrated so that each class is as hard to fold as the real survey.
 
 TESSSyn has 165,000 light curves in eleven variability classes. Each curve takes the shape of a real TESS star and places it on the sampling and noise of a real two-minute TESS sector, so the true period is known exactly. Phase wander, amplitude changes, extra modes and correlated noise are then added at strengths fitted per class to real TESS photometry.
 
-This repository has the generator and a small reader for the released set. The data are on [Zenodo](https://doi.org/10.5281/zenodo.XXXXXXX) and the method is described in the [paper](https://doi.org/10.5281/zenodo.23195170).
+This repository has the generator and a small reader for the released set. The data are on [CaltechDATA](https://data.caltech.edu) and the method is described in the [paper](https://doi.org/10.5281/zenodo.23195170).
 
 | | |
 |---|---|
@@ -269,4 +270,20 @@ docs/               notes on each stage
 }
 ```
 
+A `CITATION.cff` is included, so GitHub's "Cite this repository" gives the same reference.
+
 Please also cite TESS (Ricker et al. 2015), the SPOC pipeline (Jenkins et al. 2016) and the source catalogue (Gao et al. 2025).
+
+## Versions
+
+Code release `v1.0.0` goes with version 1.0.0 of the CaltechDATA record (`synth_v6`). Check out the tag that matches the data you downloaded:
+
+```bash
+git clone --branch v1.0.0 https://github.com/AshishMahabal/TESSSyn.git
+```
+
+Changes are listed in [CHANGELOG.md](CHANGELOG.md).
+
+## License
+
+The code is released under the [Apache License 2.0](LICENSE). The data record carries its own license (see its README).

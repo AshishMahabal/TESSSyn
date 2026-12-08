@@ -20,7 +20,7 @@ can be handed to a PyTorch `DataLoader` with `num_workers > 0`.
 """
 from __future__ import annotations
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 import os
 from dataclasses import dataclass

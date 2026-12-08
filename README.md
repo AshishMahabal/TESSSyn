@@ -6,9 +6,9 @@ calibrated so that each class is as hard to fold as the real survey.
 </p>
 
 <p align="center">
-  <a href="https://doi.org/10.5281/zenodo.23195170"><img src="https://img.shields.io/badge/paper-10.5281%2Fzenodo.23195170-1b3a6b" alt="Paper"></a>
-  <a href="https://data.caltech.edu"><img src="https://img.shields.io/badge/data-CaltechDATA-1b3a6b" alt="Data"></a>
-  <a href="https://github.com/AshishMahabal/TESSSyn/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/version-1.0.0-informational" alt="Version 1.0.0"></a>
+  <a href="https://arxiv.org/abs/2612.04431"><img src="https://img.shields.io/badge/arXiv-2612.04431-b31b1b" alt="arXiv:2612.04431"></a>
+  <a href="https://doi.org/10.22002/d4wng-41b08"><img src="https://img.shields.io/badge/data-10.22002%2Fd4wng--41b08-1b3a6b" alt="Data DOI 10.22002/d4wng-41b08"></a>
+  <a href="https://github.com/AshishMahabal/TESSSyn/releases/tag/v1.0.1"><img src="https://img.shields.io/badge/version-1.0.1-informational" alt="Version 1.0.1"></a>
   <img src="https://img.shields.io/badge/python-3.9-informational" alt="Python 3.9">
 </p>
 
@@ -19,7 +19,7 @@ calibrated so that each class is as hard to fold as the real survey.
 
 TESSSyn has 165,000 light curves in eleven variability classes. Each curve takes the shape of a real TESS star and places it on the sampling and noise of a real two-minute TESS sector, so the true period is known exactly. Phase wander, amplitude changes, extra modes and correlated noise are then added at strengths fitted per class to real TESS photometry.
 
-This repository has the generator and a small reader for the released set. The data are on [CaltechDATA](https://data.caltech.edu) and the method is described in the [paper](https://doi.org/10.5281/zenodo.23195170).
+This repository has the generator and a small reader for the released set. The data are on [CaltechDATA](https://doi.org/10.22002/d4wng-41b08) and the method is described in the [paper](https://arxiv.org/abs/2612.04431).
 
 | | |
 |---|---|
@@ -54,7 +54,7 @@ git clone https://github.com/AshishMahabal/TESSSyn.git && cd TESSSyn
 pip install numpy pandas pyarrow h5py
 ```
 
-Download the data record into one folder, then:
+Download the [data record](https://doi.org/10.22002/d4wng-41b08) into one folder, then:
 
 ```python
 from tesssyn import SynthSet
@@ -258,32 +258,54 @@ docs/               notes on each stage
 
 ## Citation
 
+The paper:
+
 ```bibtex
 @misc{lohia2026tesssyn,
-  author    = {Lohia, Tejas and Mahabal, Ashish},
-  title     = {Synthetic Training Sets No Easier Than the Survey:
-               Difficulty-Calibrated {TESS} Light Curves for Machine Learning},
-  year      = {2026},
-  publisher = {Zenodo},
-  doi       = {10.5281/zenodo.23195170},
-  url       = {https://doi.org/10.5281/zenodo.23195170}
+  author        = {Lohia, Tejas and Mahabal, Ashish},
+  title         = {Synthetic Training Sets No Easier Than the Survey:
+                   Difficulty-Calibrated {TESS} Light Curves for Machine Learning},
+  year          = {2026},
+  eprint        = {2612.04431},
+  archivePrefix = {arXiv},
+  primaryClass  = {astro-ph.IM},
+  doi           = {10.48550/arXiv.2612.04431},
+  url           = {https://arxiv.org/abs/2612.04431}
 }
 ```
 
-A `CITATION.cff` is included, so GitHub's "Cite this repository" gives the same reference.
+The data:
+
+```bibtex
+@misc{lohia2026tesssyndata,
+  author    = {Lohia, Tejas and Mahabal, Ashish},
+  title     = {{TESSSyn}: Difficulty-Calibrated Synthetic {TESS} Light Curves (synth\_v6)},
+  year      = {2026},
+  publisher = {CaltechDATA},
+  doi       = {10.22002/d4wng-41b08},
+  url       = {https://doi.org/10.22002/d4wng-41b08}
+}
+```
+
+A `CITATION.cff` is included, so GitHub's "Cite this repository" gives the paper reference.
 
 Please also cite TESS (Ricker et al. 2015), the SPOC pipeline (Jenkins et al. 2016) and the source catalogue (Gao et al. 2025).
 
 ## Versions
 
-Code release `v1.0.0` goes with version 1.0.0 of the CaltechDATA record (`synth_v6`). Check out the tag that matches the data you downloaded:
+| Code | Data record | Notes |
+|---|---|---|
+| `v1.0.1` | 1.0.0 ([10.22002/z5z2c-3rx02](https://doi.org/10.22002/z5z2c-3rx02)) | links the arXiv paper and the CaltechDATA record; code unchanged |
+| `v1.0.0` | 1.0.0 ([10.22002/z5z2c-3rx02](https://doi.org/10.22002/z5z2c-3rx02)) | first release (`synth_v6`) |
+
+[10.22002/d4wng-41b08](https://doi.org/10.22002/d4wng-41b08) always resolves to the newest version of the data record; the DOIs in the table are fixed to one version. Check out the tag that matches the data you downloaded:
 
 ```bash
-git clone --branch v1.0.0 https://github.com/AshishMahabal/TESSSyn.git
+git clone --branch v1.0.1 https://github.com/AshishMahabal/TESSSyn.git
 ```
 
 Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
-The code is released under the [Apache License 2.0](LICENSE). The data record carries its own license (see its README).
+The code is released under the [Apache License 2.0](LICENSE). The [data record](https://doi.org/10.22002/d4wng-41b08) is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).

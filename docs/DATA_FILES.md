@@ -1,8 +1,9 @@
 # Data files
 
-The data record holds eleven files (18.8 GB). Put them together in one folder and point `$TESS_FP_OUTPUT_ROOT`
-at it. With these files you can read every curve, repaint `synth_v6.h5` byte-identical, and paint a set of any
-size with [`scripts/generate.sh`](../scripts/generate.sh).
+The [data record](https://doi.org/10.22002/d4wng-41b08) holds eleven data files (18.8 GB), plus its own
+`README.md`, `provenance.md` and `MANIFEST.tsv`. Put the data files together in one folder and point
+`$TESS_FP_OUTPUT_ROOT` at it. With these files you can read every curve, repaint `synth_v6.h5` byte-identical,
+and paint a set of any size with [`scripts/generate.sh`](../scripts/generate.sh).
 
 ## The data record
 

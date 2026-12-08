@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software or the TESSSyn data, please cite the paper below."
 title: "TESSSyn: generator for difficulty-calibrated synthetic TESS light curves"
 type: software
-version: 1.0.0
-date-released: 2026-11-24
+version: 1.0.1
+date-released: 2026-12-07
 license: Apache-2.0
 repository-code: "https://github.com/AshishMahabal/TESSSyn"
 authors:
@@ -31,6 +31,22 @@ preferred-citation:
     - family-names: Mahabal
       given-names: Ashish
   year: 2026
-  publisher:
-    name: Zenodo
-  doi: "10.5281/zenodo.23195170"
+  month: 12
+  journal: "arXiv"
+  notes: "arXiv:2612.04431 [astro-ph.IM]"
+  doi: "10.48550/arXiv.2612.04431"
+  url: "https://arxiv.org/abs/2612.04431"
+references:
+  - type: data
+    title: "TESSSyn: Difficulty-Calibrated Synthetic TESS Light Curves (synth_v6)"
+    authors:
+      - family-names: Lohia
+        given-names: Tejas
+      - family-names: Mahabal
+        given-names: Ashish
+    year: 2026
+    publisher:
+      name: CaltechDATA
+    license: CC0-1.0
+    doi: "10.22002/d4wng-41b08"
+    url: "https://doi.org/10.22002/d4wng-41b08"
